@@ -1,5 +1,8 @@
 # MCP server config (contains API credentials)
 .mcp.json
 
+# API credentials
+.env
+
 # Claude Code local settings (personal overrides)
 .claude/settings.local.json
